@@ -1,0 +1,23 @@
+# Python / packaging
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# Generated teaching checkpoints (regenerate with phases/build_checkpoints.py)
+phases/checkpoints/
+
+# Local configuration and editor files
+.DS_Store
+__MACOSX/
+._*
+.idea/
+.vscode/
+.env
+.env.*

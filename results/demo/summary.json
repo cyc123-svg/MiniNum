@@ -1,0 +1,119 @@
+{
+  "observations": 309,
+  "original_missing": 0,
+  "injected_missing": 2,
+  "mean": 49.75210355987058,
+  "median": 40.0,
+  "variance": 1631.1166056073978,
+  "std": 40.38708463862424,
+  "minimum": 0.0,
+  "maximum": 190.2,
+  "maximum_year": 1957,
+  "above_mean": 123,
+  "top5": [
+    190.2,
+    184.8,
+    159.0,
+    157.6,
+    155.4
+  ],
+  "unusual": [
+    {
+      "year": 1778,
+      "activity": 154.4,
+      "z": 2.591
+    },
+    {
+      "year": 1787,
+      "activity": 132.0,
+      "z": 2.036
+    },
+    {
+      "year": 1788,
+      "activity": 130.9,
+      "z": 2.009
+    },
+    {
+      "year": 1837,
+      "activity": 138.3,
+      "z": 2.192
+    },
+    {
+      "year": 1870,
+      "activity": 139.0,
+      "z": 2.21
+    },
+    {
+      "year": 1947,
+      "activity": 151.6,
+      "z": 2.522
+    },
+    {
+      "year": 1948,
+      "activity": 136.3,
+      "z": 2.143
+    },
+    {
+      "year": 1949,
+      "activity": 134.7,
+      "z": 2.103
+    },
+    {
+      "year": 1956,
+      "activity": 141.7,
+      "z": 2.277
+    },
+    {
+      "year": 1957,
+      "activity": 190.2,
+      "z": 3.478
+    },
+    {
+      "year": 1958,
+      "activity": 184.8,
+      "z": 3.344
+    },
+    {
+      "year": 1959,
+      "activity": 159.0,
+      "z": 2.705
+    },
+    {
+      "year": 1979,
+      "activity": 155.4,
+      "z": 2.616
+    },
+    {
+      "year": 1980,
+      "activity": 154.6,
+      "z": 2.596
+    },
+    {
+      "year": 1981,
+      "activity": 140.4,
+      "z": 2.244
+    },
+    {
+      "year": 1989,
+      "activity": 157.6,
+      "z": 2.67
+    },
+    {
+      "year": 1990,
+      "activity": 142.6,
+      "z": 2.299
+    },
+    {
+      "year": 1991,
+      "activity": 145.7,
+      "z": 2.376
+    }
+  ],
+  "sorted_min": 0.0,
+  "sorted_max": 190.2,
+  "moving_window": 11,
+  "moving_sum_median_seconds": {
+    "moving_sum_naive": 2.352100273128599e-05,
+    "moving_sum": 1.1916999937966466e-05
+  }
+}

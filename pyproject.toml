@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "mininum-edu"
+version = "1.0.0"
+description = "Educational numerical arrays, algorithms and scientific data analysis in Python"
+readme = "README.md"
+authors = [{name = "Yuchen Cai"}]
+keywords = ["numerical computing", "algorithms", "arrays", "benchmarking", "education"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Education",
+]
+requires-python = ">=3.10"
+dependencies = ["matplotlib>=3.6"]
+[project.optional-dependencies]
+test = ["pytest>=7", "numpy>=1.24"]
+[tool.setuptools.packages.find]
+include = ["mininum*"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

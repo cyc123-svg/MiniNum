@@ -1,0 +1,25 @@
+problem,algorithm,theory,measured_slope
+duplicates,nested,O(n²),1.98
+duplicates,hash,O(n),0.93
+pair_sum,nested,O(n²),2.03
+pair_sum,hash,O(n),0.95
+range_queries,scan,O(n²),1.8
+range_queries,prefix,O(n),0.95
+moving_sum,scan,O(n²),1.76
+moving_sum,sliding,O(n),0.97
+sorting,bubble,O(n²),2.02
+sorting,merge,O(n log n),1.12
+sorting,quicksort,O(n log n),1.07
+sorting,builtin,O(n log n),1.12
+frequency,nested,O(n²),1.93
+frequency,hash,O(n),0.95
+frequency,sort_scan,O(n log n),1.13
+median,sort,O(n log n),1.15
+median,quickselect,O(n),0.9
+top_k,sort,O(n log n),1.14
+top_k,heap,"O(n log k), k=10",0.51
+linear_scaling,prefix,O(n),1.01
+linear_scaling,hash_frequency,O(n),1.0
+matrix,ijk,O(n³),2.95
+matrix,ikj,O(n³),2.88
+matrix,blocked,O(n³),2.93

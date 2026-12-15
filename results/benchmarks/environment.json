@@ -1,0 +1,9 @@
+{
+  "python": "3.10.22 (main, Oct 29 2026, 20:29:19) [Clang 20.1.8 ]",
+  "platform": "macOS-15.6.1-arm64-arm-64bit",
+  "processor": "arm",
+  "timer": "perf_counter",
+  "memory": "tracemalloc peak Python allocations; separate trial",
+  "seed": 123,
+  "protocol": "1 warm-up, median of 3 timed trials; input generation excluded"
+}
